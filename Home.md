@@ -9,6 +9,7 @@ Este repositorio se crea como parte de una práctica de la asignatura M2.851 - T
 ***
 ## ARCHIVOS QUE HACEN PARTE DE LA ENTREGA
 * xxx
+* DOI de Zenodo del dataset generado.
 
 ***
 ## RECURSOS UTILIZADOS EN EL DESARROLLO DE LA PRÁCTICA
