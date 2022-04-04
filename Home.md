@@ -1,6 +1,6 @@
 # PRACTICA 1 - Web scraping
 
-Título: Dataset de los grupos de investigación colombianos con categoría A y que hacen parte de los Programas Nacionales de Ciencia, Tecnología e Innovación en Salud e Ingeniería.
+Título: Dataset de los grupos de investigación colombianos con categoría A y A1 y que hacen parte de los Programas Nacionales de Ciencia, Tecnología e Innovación en Salud e Ingeniería.
 
 Este repositorio se crea como parte de una práctica de la asignatura M2.851 - Tipología y ciclo de vida de los datos aula 1, de la UOC, en el Máster de Ciencia de Datos. En la cual se elaborará un caso práctico orientado a aprender a identificar los datos relevantes para un proyecto analítico y usar herramientas de extracción de datos. 
 ***
@@ -19,8 +19,9 @@ Si bien en la plataforma se puede consultar la información a través varios cri
 
 ***
 ## ARCHIVOS QUE HACEN PARTE DE LA ENTREGA
-* xxx
-* DOI de Zenodo del dataset generado.
+* practica_01.py
+* out.csv
+* Desarrollo.ipynb
 
 ***
 ## RECURSOS UTILIZADOS EN EL DESARROLLO DE LA PRÁCTICA
