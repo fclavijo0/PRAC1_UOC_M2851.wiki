@@ -24,6 +24,7 @@ Si bien en la plataforma se puede consultar la información a través varios cri
 * Desarrollo.pdf - Corresponde al documento en formato PDF que contiene las respuestas a las preguntas planteadas en la práctica
 
 * Link al video: https://drive.google.com/drive/folders/1qtMCDjFYd46A-r2z0ZXQlq6_HxfYWuVf?usp=sharing
+* Dataset en Zenodo y el código DOI es: 10.5281/zenodo.6441181 Link: https://doi.org/10.5281/zenodo.6441181
 
 ***
 ## RECURSOS UTILIZADOS EN EL DESARROLLO DE LA PRÁCTICA
