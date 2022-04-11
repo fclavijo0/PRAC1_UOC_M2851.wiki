@@ -21,7 +21,7 @@ Si bien en la plataforma se puede consultar la información a través varios cri
 ## ARCHIVOS QUE HACEN PARTE DE LA ENTREGA
 * Codigo_practica.py
 * Salida.csv
-* Desarrollo.ipynb
+* Desarrollo.pdf
 
 * Link al video: https://drive.google.com/drive/folders/1qtMCDjFYd46A-r2z0ZXQlq6_HxfYWuVf?usp=sharing
 
