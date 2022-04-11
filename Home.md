@@ -19,9 +19,9 @@ Si bien en la plataforma se puede consultar la información a través varios cri
 
 ***
 ## ARCHIVOS QUE HACEN PARTE DE LA ENTREGA
-* Codigo_practica.py
-* Salida.csv
-* Desarrollo.pdf
+* Codigo_practica.py - Corresponde al documento que contiene el código que realiza el web scraping a la página seleccionada.
+* Salida.csv - Corresponde al documento de salida del proceso de web scraping que contiene los datos recabados de la página seleccionada.
+* Desarrollo.pdf - Corresponde al documento en formato PDF que contiene las respuestas a las preguntas planteadas en la práctica
 
 * Link al video: https://drive.google.com/drive/folders/1qtMCDjFYd46A-r2z0ZXQlq6_HxfYWuVf?usp=sharing
 
